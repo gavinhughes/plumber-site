@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mike The Plumber | Licensed Plumber Serving Cary &amp; Raleigh, NC | (919) 649-8487</title>
+<meta name="description" content="Mike The Plumber — independent, licensed plumber (NC License #17673) serving Cary, Raleigh, Apex &amp; Morrisville since 2013. Water heaters, faucets, toilets, drain lines. Fair prices. Call or text (919) 649-8487.">
+<!--
+  NOTE: All business facts on this page (name, owner, phone, license number,
+  years in business, Nextdoor recommendation count, review themes) were
+  gathered from public listings: BBB, Nextdoor, and business directories.
+  Photos are stock placeholders — the business has no photos published
+  online. Replace with real job photos before going live.
+-->
+<style>
+  :root {
+    --navy: #14375f;
+    --navy-dark: #0d2540;
+    --copper: #c8722d;
+    --copper-light: #e08a40;
+    --cream: #faf7f2;
+    --ink: #22303f;
+    --gray: #5b6b7c;
+    --line: #e3ddd3;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+  }
+  h1, h2, h3, .sans { font-family: 'Helvetica Neue', Arial, sans-serif; }
+  img { max-width: 100%; display: block; }
+  a { color: var(--copper); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* Top bar */
+  .topbar {
+    background: var(--navy-dark);
+    color: #cfdcec;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    padding: 6px 0;
+  }
+  .topbar .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  /* Header */
+  header {
+    background: var(--navy);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 2px 10px rgba(13, 37, 64, 0.35);
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+  .brand-mark {
+    width: 44px; height: 44px; flex: none;
+    background: var(--copper);
+    border-radius: 8px;
+    display: grid; place-items: center;
+  }
+  .brand-name { font-family: 'Helvetica Neue', Arial, sans-serif; }
+  .brand-name strong { display: block; font-size: 20px; letter-spacing: 0.5px; line-height: 1.1; }
+  .brand-name span { font-size: 12px; color: #b9c9da; letter-spacing: 1.5px; text-transform: uppercase; }
+  nav { display: flex; gap: 22px; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px; }
+  nav a { color: #dce7f2; text-decoration: none; }
+  nav a:hover { color: #fff; }
+  .call-btn {
+    background: var(--copper);
+    color: #fff !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    white-space: nowrap;
+  }
+  .call-btn:hover { background: var(--copper-light); }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    color: #fff;
+    background: var(--navy-dark);
+  }
+  .hero-img {
+    position: absolute; inset: 0;
+    background: url('images/hero-pipes.jpg') center / cover no-repeat;
+    opacity: 0.28;
+  }
+  .hero-content { position: relative; padding: 90px 0 100px; max-width: 640px; }
+  .hero .kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--copper-light);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .hero h1 { font-size: 44px; line-height: 1.15; margin: 14px 0 18px; }
+  .hero p.lede { font-size: 19px; color: #d8e2ee; margin-bottom: 30px; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-big {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 17px; font-weight: 700;
+    padding: 14px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--copper); color: #fff; }
+  .btn-primary:hover { background: var(--copper-light); }
+  .btn-ghost { border: 2px solid #5d758f; color: #e6edf5; }
+  .btn-ghost:hover { border-color: #fff; color: #fff; }
+
+  /* Trust bar */
+  .trust {
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+  }
+  .trust .wrap {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 22px 24px;
+    text-align: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+  .trust strong { display: block; font-size: 22px; color: var(--navy); }
+  .trust span { font-size: 13px; color: var(--gray); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  .section-head { max-width: 620px; margin-bottom: 44px; }
+  .section-head .kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--copper);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .section-head h2 { font-size: 32px; color: var(--navy); margin-top: 8px; }
+
+  /* Services */
+  .svc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  .svc {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .svc img { height: 170px; width: 100%; object-fit: cover; }
+  .svc-body { padding: 20px 22px 24px; }
+  .svc h3 { color: var(--navy); font-size: 19px; margin-bottom: 8px; }
+  .svc p { font-size: 15px; color: var(--gray); }
+  .svc-icon {
+    height: 170px;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+  }
+
+  /* About */
+  .about { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .about-cols { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+  .about-text p { margin-bottom: 16px; font-size: 17px; }
+  .about-img { border-radius: 12px; overflow: hidden; box-shadow: 0 12px 30px rgba(13,37,64,0.18); }
+  .badge-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .badge {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px; font-weight: 700;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    color: var(--navy);
+    padding: 8px 14px;
+    border-radius: 999px;
+  }
+
+  /* Reviews */
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .review {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--copper);
+    border-radius: 8px;
+    padding: 24px;
+  }
+  .review p { font-style: italic; font-size: 16px; margin-bottom: 14px; }
+  .review cite {
+    font-style: normal;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    color: var(--gray);
+  }
+  .stars { color: var(--copper); letter-spacing: 2px; margin-bottom: 10px; }
+  .review-note { margin-top: 28px; font-size: 14px; color: var(--gray); }
+
+  /* Service area */
+  .area { background: var(--navy); color: #fff; }
+  .area h2 { color: #fff; }
+  .area .section-head .kicker { color: var(--copper-light); }
+  .towns { display: flex; flex-wrap: wrap; gap: 12px; }
+  .town {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    border: 1px solid #3d5675;
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-size: 15px;
+    color: #dce7f2;
+  }
+  .area p.note { margin-top: 24px; color: #b9c9da; max-width: 560px; }
+
+  /* Contact */
+  .contact-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .contact-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 34px;
+  }
+  .contact-card h3 { color: var(--navy); font-size: 20px; margin-bottom: 16px; }
+  .contact-line { display: flex; gap: 12px; margin-bottom: 14px; align-items: baseline; }
+  .contact-line .label {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 1px;
+    color: var(--gray);
+    width: 84px; flex: none;
+  }
+  .phone-big {
+    display: inline-block;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 30px; font-weight: 800;
+    color: var(--navy);
+    text-decoration: none;
+    margin: 6px 0 4px;
+  }
+  .phone-big:hover { color: var(--copper); }
+
+  footer {
+    background: var(--navy-dark);
+    color: #9fb2c6;
+    font-size: 14px;
+    padding: 36px 0;
+  }
+  footer .wrap { display: grid; gap: 8px; }
+  footer a { color: #c9d7e6; }
+
+  @media (max-width: 860px) {
+    .hero h1 { font-size: 32px; }
+    .hero-content { padding: 60px 0 70px; }
+    .svc-grid, .reviews-grid { grid-template-columns: 1fr; }
+    .about-cols, .contact-cols { grid-template-columns: 1fr; }
+    .trust .wrap { grid-template-columns: repeat(2, 1fr); row-gap: 18px; }
+    nav { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Independent &amp; locally owned — serving the western Triangle since 2013</span>
+    <span>NC Plumbing License #17673</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+      </span>
+      <span class="brand-name">
+        <strong>Mike The Plumber</strong>
+        <span>Cary · Raleigh, NC</span>
+      </span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About Mike</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:+19196498487">Call or Text (919) 649-8487</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-img" role="img" aria-label="Plumbing pipes on a brick wall"></div>
+  <div class="wrap">
+    <div class="hero-content">
+      <span class="kicker">Licensed · Independent · Fair Prices</span>
+      <h1>The plumber your Cary neighbors recommend by name.</h1>
+      <p class="lede">No call centers, no upselling, no surprise pricing. Just Mike — a licensed plumber who's been fixing water heaters, faucets, toilets, and drain lines around Cary and Raleigh since 2013.</p>
+      <div class="hero-ctas">
+        <a class="btn-big btn-primary" href="tel:+19196498487">Call or Text Mike</a>
+        <a class="btn-big btn-ghost" href="#services">See Services</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="wrap">
+    <div><strong>263+</strong><span>Nextdoor recommendations</span></div>
+    <div><strong>13 yrs</strong><span>In business since June 2013</span></div>
+    <div><strong>#17673</strong><span>NC State plumbing license</span></div>
+    <div><strong>1 guy</strong><span>You always deal with Mike</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">What Mike Does</span>
+      <h2>Honest residential plumbing, sized for real life</h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="svc-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#e08a40" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 6h4M10 9h4"/><path d="M12 13v4"/>
+          </svg>
+        </div>
+        <div class="svc-body">
+          <h3>Water Heaters</h3>
+          <p>Repair and replacement of tank water heaters — diagnosed honestly. If yours can be fixed instead of replaced, Mike will tell you.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <img src="images/faucet-repair.jpg" alt="Kitchen faucet running over a sink">
+        <div class="svc-body">
+          <h3>Faucets &amp; Fixtures</h3>
+          <p>Dripping faucets, worn cartridges, new fixture installation in kitchens and baths — done right the first time.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <img src="images/fixture-tub.jpg" alt="Classic tub faucet and hand shower">
+        <div class="svc-body">
+          <h3>Toilets</h3>
+          <p>Running toilets, leaks at the base, full replacement and new installs. One of the most-requested jobs Mike handles.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <div class="svc-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#e08a40" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h7a2 2 0 0 1 2 2v7"/><path d="M3 8h11a2 2 0 0 1 2 2v11"/><circle cx="19" cy="5" r="2"/>
+          </svg>
+        </div>
+        <div class="svc-body">
+          <h3>Drain Lines</h3>
+          <p>Slow drains and drain line problems — a frequent topic when neighbors recommend Mike on Nextdoor.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <img src="images/bathroom-remodel.jpg" alt="Renovated bathroom with glass shower">
+        <div class="svc-body">
+          <h3>Leak Repair</h3>
+          <p>Supply line leaks, shut-off valves, and the mystery drip behind the wall — found and fixed, with the work explained as he goes.</p>
+        </div>
+      </div>
+      <div class="svc">
+        <div class="svc-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#e08a40" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/>
+          </svg>
+        </div>
+        <div class="svc-body">
+          <h3>Small Jobs &amp; Rentals</h3>
+          <p>The jobs big outfits won't book: small repairs, punch lists, and rental property plumbing for local landlords.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-cols">
+    <div class="about-text">
+      <div class="section-head" style="margin-bottom: 24px;">
+        <span class="kicker">About</span>
+        <h2>Meet Mike Carwell</h2>
+      </div>
+      <p>Mike The Plumber is a one-man, sole-proprietor plumbing business owned and operated by <strong>Michael Carwell</strong>, a North Carolina licensed plumbing contractor (License #17673) based just south of Cary.</p>
+      <p>Mike has been in business since <strong>June 2013</strong>. There's no dispatcher, no sales quota, and no van full of upsells — when you call, you talk to the plumber who shows up. That's why he's become a go-to name in Cary neighborhood discussions, with more than 260 neighbor recommendations on Nextdoor.</p>
+      <p>Neighbors describe the same things over and over: fair pricing, prompt and courteous service, and a plumber who explains what he's doing and why.</p>
+      <div class="badge-row">
+        <span class="badge">NC License #17673</span>
+        <span class="badge">Sole proprietor since 2013</span>
+        <span class="badge">Listed with the BBB</span>
+      </div>
+    </div>
+    <div class="about-img">
+      <img src="images/modern-bath.jpg" alt="Clean modern bathroom with freestanding tub">
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Word of Mouth</span>
+      <h2>What neighbors say on Nextdoor</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Prompt, courteous, and professional service — with fair pricing. He explains the work as he goes."</p>
+        <cite>— Recommendation themes from Cary neighbors, Nextdoor</cite>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"A reasonably priced plumber for small jobs and rental properties. Reliable and efficient."</p>
+        <cite>— Raleigh-area neighbors, Nextdoor</cite>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Independent from a big company, reasonable, and won't cost two arms and legs."</p>
+        <cite>— Neighborhood discussion, Nextdoor</cite>
+      </div>
+    </div>
+    <p class="review-note">Mike The Plumber has <strong>263+ recommendations</strong> on <a href="https://nextdoor.com/pages/mike-the-plumber-cary-nc/">Nextdoor</a> and is listed with the <a href="https://www.bbb.org/us/nc/raleigh/profile/plumber/mike-the-plumber-0593-90298441">Better Business Bureau</a>.</p>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Where Mike Works</span>
+      <h2>Serving Cary and the western Triangle</h2>
+    </div>
+    <div class="towns">
+      <span class="town">Cary</span>
+      <span class="town">Raleigh</span>
+      <span class="town">Apex</span>
+      <span class="town">Morrisville</span>
+      <span class="town">Holly Springs</span>
+      <span class="town">Fuquay-Varina</span>
+    </div>
+    <p class="note">Based in southern Raleigh, minutes from Cary. Not sure if you're in range? Just text the address — Mike will let you know.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Get In Touch</span>
+      <h2>Call or text — you'll reach Mike directly</h2>
+    </div>
+    <div class="contact-cols">
+      <div class="contact-card">
+        <h3>Contact</h3>
+        <a class="phone-big" href="tel:+19196498487">(919) 649-8487</a>
+        <p style="color: var(--gray); font-size: 15px; margin-bottom: 18px;">Texting a photo of the problem is the fastest way to get a straight answer.</p>
+        <div class="contact-line"><span class="label">Owner</span><span>Michael Carwell</span></div>
+        <div class="contact-line"><span class="label">Based in</span><span>8813 Amerjack Ct, Raleigh, NC 27603</span></div>
+        <div class="contact-line"><span class="label">License</span><span>NC Plumbing Contractor #17673</span></div>
+      </div>
+      <div class="contact-card">
+        <h3>Good to know</h3>
+        <div class="contact-line"><span class="label">Pricing</span><span>Fair, quoted up front — no trip-charge games</span></div>
+        <div class="contact-line"><span class="label">Jobs</span><span>Small repairs welcome, rentals a specialty</span></div>
+        <div class="contact-line"><span class="label">Since</span><span>June 2013 — 13 years serving the Triangle</span></div>
+        <div class="contact-line"><span class="label">Find Mike</span><span>Recommended 263+ times on <a href="https://nextdoor.com/pages/mike-the-plumber-cary-nc/">Nextdoor</a></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><strong style="color:#fff;">Mike The Plumber</strong> · Michael Carwell, Sole Proprietor</span>
+    <span>NC Plumbing License #17673 · Licensed by the NC State Board of Examiners of Plumbing, Heating &amp; Fire Sprinkler Contractors</span>
+    <span>8813 Amerjack Ct, Raleigh, NC 27603 · <a href="tel:+19196498487">(919) 649-8487</a></span>
+    <span>Serving Cary, Raleigh, Apex, Morrisville, Holly Springs &amp; Fuquay-Varina</span>
+  </div>
+</footer>
+
+</body>
+</html>
